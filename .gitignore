@@ -1,0 +1,8 @@
+# Release 附件（大文件不进 git 历史 —— 走 GitHub Releases）
+release/
+*.zip
+*.mp4
+
+# 临时
+.Temp/
+*.log
